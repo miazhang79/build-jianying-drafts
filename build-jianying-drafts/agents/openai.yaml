@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映草稿一次成型"
+  short_description: "安全生成剪映11.3草稿，处理配图、动态表情、口播与BGM音量"
+  default_prompt: "使用 $build-jianying-drafts 根据图片、口播、BGM和内置表情生成可直接打开的剪映草稿。"
